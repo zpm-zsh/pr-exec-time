@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "plugin": "zpm-zsh/pr-exec-time",
+  "name": "Execution time",
+  "description": "How long the last command ran, shown when it took at least a few seconds.",
+  "target": "segment",
+  "variable": "pr_exec_time",
+  "async": true,
+  "requires": {
+    "plugins": [
+      "zpm-zsh/colors",
+      "zpm-zsh/pretty-time-zsh"
+    ]
+  },
+  "settings": {
+    "PR_EXEC_TIME_ELAPSED": {
+      "type": "number",
+      "default": 5,
+      "description": "Show the segment only when the last command ran at least this many seconds."
+    }
+  },
+  "variants": [
+    {
+      "id": "seconds",
+      "description": "Command ran for under a minute.",
+      "sample": [
+        {
+          "text": "7s",
+          "style": [
+            "cyan",
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minutes",
+      "description": "Command ran for a minute or more.",
+      "sample": [
+        {
+          "text": "2m 5s",
+          "style": [
+            "cyan",
+            "bold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hidden",
+      "description": "Last command was faster than PR_EXEC_TIME_ELAPSED.",
+      "sample": []
+    }
+  ]
+}

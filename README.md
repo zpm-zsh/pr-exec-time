@@ -11,6 +11,14 @@ PROMPT='$pr_exec_time ...REST OF PROMPT'
 #### Screenshot
 ![Screenshot](./image.png)
 
+## Settings
+
+Set these before the prompt is drawn; they are read on every prompt.
+
+| Variable | Default | Description |
+|---|---|---|
+| `PR_EXEC_TIME_ELAPSED` | `5` | Show the segment only when the last command ran at least this many seconds |
+
 ## Installation
 
 ### This plugin depends on [pretty-time-zsh](https://github.com/sindresorhus/pretty-time-zsh)
