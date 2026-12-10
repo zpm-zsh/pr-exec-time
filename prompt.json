@@ -25,7 +25,7 @@
       "description": "Command ran for under a minute.",
       "sample": [
         {
-          "text": " 7s",
+          "text": "7s",
           "style": [
             "cyan",
             "bold"
@@ -38,7 +38,7 @@
       "description": "Command ran for a minute or more.",
       "sample": [
         {
-          "text": " 2m 5s",
+          "text": "2m 5s",
           "style": [
             "cyan",
             "bold"

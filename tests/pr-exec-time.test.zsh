@@ -3,7 +3,6 @@ source "${PROMPT_BUILDER:-$HOME/Projects/GitHub/zpm-zsh/prompt-builder}/ci/harne
 
 load_plugin colors
 load_plugin helpers
-fpath+=( "$PLUGINS_DIR/zpm-zsh---pretty-time-zsh/functions" )
 load_plugin pretty-time-zsh
 load_plugin pr-exec-time
 

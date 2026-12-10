@@ -9,6 +9,7 @@ typeset -g pr_exec_time
 typeset -g _pr_exec_time_timer
 
 if (( $+functions[zpm] )); then
+  zpm load zpm-zsh/colors
   zpm load zpm-zsh/pretty-time-zsh
 fi
 
