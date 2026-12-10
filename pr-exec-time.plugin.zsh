@@ -1,5 +1,8 @@
 #!/usr/bin/env zsh
 
+0="${${ZERO:-${0:#$ZSH_ARGZERO}}:-${(%):-%N}}"
+0="${${(M)0:#/*}:-$PWD/$0}"
+
 : ${PR_EXEC_TIME_ELAPSED:=5}
 
 typeset -g pr_exec_time
@@ -14,13 +17,13 @@ function _pr_exec_time_preexec() {
 }
 
 function _pr_exec_time() {
+  pr_exec_time=''
+
   if [[ -n $_pr_exec_time_timer ]]; then
     local pr_time_spend=$(($SECONDS - $_pr_exec_time_timer))
 
     if [[ $pr_time_spend -ge $PR_EXEC_TIME_ELAPSED ]]; then
       pr_exec_time=" %{${c[cyan]}${c[bold]}%}$(pretty-time $pr_time_spend)%{${c[reset]}%}"
-    else
-      pr_exec_time=''
     fi
 
     _pr_exec_time_timer=''

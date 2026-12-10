@@ -11,8 +11,6 @@ PROMPT='$pr_exec_time ...REST OF PROMPT'
 #### Screenshot
 ![Screenshot](./image.png)
 
-This plugin made to be fast. It runs in background and update information only if need.
-
 ## Installation
 
 ### This plugin depends on [pretty-time-zsh](https://github.com/sindresorhus/pretty-time-zsh)
