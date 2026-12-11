@@ -4,6 +4,7 @@
   "name": "Execution time",
   "description": "How long the last command ran, shown when it took at least a few seconds.",
   "target": "segment",
+  "side": "right",
   "variable": "pr_exec_time",
   "async": true,
   "requires": {
