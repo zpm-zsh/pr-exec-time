@@ -4,6 +4,7 @@
   "name": "Execution time",
   "description": "How long the last command ran, shown when it took at least a few seconds.",
   "target": "segment",
+  "side": "right",
   "variable": "pr_exec_time",
   "async": true,
   "requires": {
@@ -23,6 +24,9 @@
     {
       "id": "seconds",
       "description": "Command ran for under a minute.",
+      "when": {
+        "duration": "seconds"
+      },
       "sample": [
         {
           "text": "7s",
@@ -36,6 +40,9 @@
     {
       "id": "minutes",
       "description": "Command ran for a minute or more.",
+      "when": {
+        "duration": "minutes"
+      },
       "sample": [
         {
           "text": "2m 5s",
